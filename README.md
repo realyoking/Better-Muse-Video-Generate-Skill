@@ -32,7 +32,7 @@ before delivering.
 Clone this repo into your Muse custom-skills folder:
 
 ```bash
-git clone https://github.com/Realyoking/better-muse-vid-gen.git \
+git clone https://github.com/realyoking/Better-Muse-Video-Generate-Skill.git \
   ~/workspace/custom-skills/better-muse-vid-gen
 ```
 
